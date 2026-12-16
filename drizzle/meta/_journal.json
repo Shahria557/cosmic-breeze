@@ -1,0 +1,55 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1794746219914,
+      "tag": "0000_faulty_professor_monster",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1794762019894,
+      "tag": "0001_wooden_baron_zemo",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1794765496702,
+      "tag": "0002_custom_admin_login",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1794770753273,
+      "tag": "0003_category_features_and_gateway",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1794771838931,
+      "tag": "0004_admin_access_and_hero_features",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1794850446722,
+      "tag": "0005_coupons_and_owner_transition",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1794858189696,
+      "tag": "0006_campaign_features",
+      "breakpoints": true
+    }
+  ]
+}

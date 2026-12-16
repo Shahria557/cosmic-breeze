@@ -1,0 +1,1 @@
+export function paymentLabel(value){return {cod:'Cash on delivery',stripe:'Card · Stripe sandbox',bkash:'bKash · SSLCommerz',nagad:'Nagad · SSLCommerz',card:'Card · SSLCommerz'}[value]||'Online payment';}

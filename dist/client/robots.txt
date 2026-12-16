@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin
+Disallow: /checkout
+Disallow: /account
+Sitemap: https://cosmic-breeze-store.verbalcalf.chatgpt.site/sitemap.xml

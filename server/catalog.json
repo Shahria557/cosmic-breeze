@@ -1,0 +1,377 @@
+[
+  {
+    "name": "FC8 Premium Turbo Fan",
+    "category": "Fan",
+    "price": 1199,
+    "oldPrice": 1299,
+    "stock": 32,
+    "rating": 4.7,
+    "reviews": 30,
+    "badge": "Best Seller",
+    "image": "/images/fc8.webp",
+    "images": [
+      "/images/fc8.webp",
+      "/images/fc8.2.webp",
+      "/images/fc8.3.webp"
+    ],
+    "tags": [
+      "COD"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#F5F5F5"
+      },
+      {
+        "name": "Black",
+        "hex": "#111827"
+      },
+      {
+        "name": "Purple",
+        "hex": "#b8a0ce"
+      }
+    ],
+    "id": "fc8-premium-turbo-fan",
+    "description": "Your own little breeze, wherever the day takes you. A compact turbo fan with a striking transparent handle and an easy-to-carry design.",
+    "position": 0
+  },
+  {
+    "name": "K801 Premium Turbo Fan",
+    "category": "Fan",
+    "price": 1199,
+    "oldPrice": 1299,
+    "stock": 10,
+    "rating": 4.7,
+    "reviews": 30,
+    "badge": "",
+    "image": "/images/k801.webp",
+    "images": [
+      "/images/k801.webp",
+      "/images/k801.2.webp",
+      "/images/k801.3.webp"
+    ],
+    "tags": [
+      "COD"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#F5F5F5"
+      },
+      {
+        "name": "Black",
+        "hex": "#111827"
+      },
+      {
+        "name": "Purple",
+        "hex": "#b8a0ce"
+      }
+    ],
+    "id": "k801-premium-turbo-fan",
+    "description": "A statement in your hand, a breeze on the go. Meet the compact turbo fan that brings a little personality to warm days.",
+    "position": 1
+  },
+  {
+    "name": "Wuji Handheld Turbo Fan",
+    "category": "Fan",
+    "price": 599,
+    "oldPrice": 650,
+    "stock": 20,
+    "rating": 4.8,
+    "reviews": 10,
+    "badge": "Best Seller",
+    "image": "/images/wuji.webp",
+    "images": [
+      "/images/wuji.webp"
+    ],
+    "tags": [
+      "COD"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#F5F5F5"
+      },
+      {
+        "name": "Mint",
+        "hex": "#6EE7B7"
+      },
+      {
+        "name": "Pink",
+        "hex": "#F9A8D4"
+      }
+    ],
+    "id": "wuji-handheld-turbo-fan",
+    "description": "Light, compact, and always by your side. Your everyday companion for commutes, outdoor plans, and everything in between.",
+    "position": 2
+  },
+  {
+    "name": "Mini Cat Fan",
+    "category": "Fan",
+    "price": 300,
+    "oldPrice": 350,
+    "stock": 20,
+    "rating": 4.8,
+    "reviews": 10,
+    "badge": "",
+    "image": "/images/mini-cat.webp",
+    "images": [
+      "/images/mini-cat.webp",
+      "/images/mini.webp"
+    ],
+    "tags": [
+      "COD"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#F5F5F5"
+      },
+      {
+        "name": "Mint",
+        "hex": "#6EE7B7"
+      },
+      {
+        "name": "Pink",
+        "hex": "#F9A8D4"
+      }
+    ],
+    "id": "mini-cat-fan",
+    "description": "Small fan. Big personality. A playful cat-inspired companion that makes keeping cool feel a little more fun.",
+    "position": 3
+  },
+  {
+    "name": "Camping Retro NightLight Rechargeable Lamp",
+    "category": "Smart Home",
+    "price": 799,
+    "oldPrice": 899,
+    "stock": 40,
+    "rating": 4.8,
+    "reviews": 61,
+    "badge": "Best Seller",
+    "image": "/images/retro-nightlight.webp",
+    "images": [
+      "/images/retro-nightlight.webp",
+      "/images/poster-retro-nightlight.webp",
+      "/images/retro-night.webp"
+    ],
+    "tags": [
+      "COD"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#F5F5F5"
+      },
+      {
+        "name": "Black",
+        "hex": "#111827"
+      },
+      {
+        "name": "Wood",
+        "hex": "#B08968"
+      }
+    ],
+    "id": "camping-retro-nightlight-rechargeable-lamp",
+    "description": "A warm glow for slow evenings. Vintage-inspired details meet rechargeable convenience, from your bedside to your next little escape.",
+    "position": 4
+  },
+  {
+    "name": "Orbit Buds Pro",
+    "category": "Audio",
+    "price": 3490,
+    "oldPrice": 4990,
+    "stock": 24,
+    "rating": 4.7,
+    "reviews": 182,
+    "badge": "Best Seller",
+    "image": "/images/external-0.webp",
+    "images": [
+      "/images/external-0.webp",
+      "/images/external-2.webp"
+    ],
+    "tags": [
+      "Free Delivery",
+      "COD"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111827"
+      },
+      {
+        "name": "White",
+        "hex": "#F5F5F5"
+      }
+    ],
+    "id": "orbit-buds-pro",
+    "description": "Meet the Orbit Buds Pro, an everyday essential selected for your space and routine. Ask our team for full specifications and warranty details before ordering.",
+    "position": 5
+  },
+  {
+    "name": "Pulse Watch X",
+    "category": "Wearables",
+    "price": 5990,
+    "oldPrice": 7490,
+    "stock": 12,
+    "rating": 4.5,
+    "reviews": 96,
+    "badge": "New",
+    "image": "/images/external-3.webp",
+    "images": [
+      "/images/external-3.webp",
+      "/images/external-4.webp",
+      "/images/external-5.webp"
+    ],
+    "tags": [
+      "Free Delivery",
+      "COD"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111827"
+      },
+      {
+        "name": "Silver",
+        "hex": "#D1D5DB"
+      },
+      {
+        "name": "Rose Gold",
+        "hex": "#E7B7A3"
+      }
+    ],
+    "id": "pulse-watch-x",
+    "description": "Meet the Pulse Watch X, an everyday essential selected for your space and routine. Ask our team for full specifications and warranty details before ordering.",
+    "position": 6
+  },
+  {
+    "name": "Flux Power Bank 20K",
+    "category": "Accessories",
+    "price": 2290,
+    "oldPrice": 2890,
+    "stock": 3,
+    "rating": 4.6,
+    "reviews": 214,
+    "badge": "Limited Stock",
+    "image": "/images/external-6.webp",
+    "images": [
+      "/images/external-6.webp",
+      "/images/external-7.webp"
+    ],
+    "tags": [
+      "COD"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111827"
+      },
+      {
+        "name": "White",
+        "hex": "#F5F5F5"
+      }
+    ],
+    "id": "flux-power-bank-20k",
+    "description": "Meet the Flux Power Bank 20K, an everyday essential selected for your space and routine. Ask our team for full specifications and warranty details before ordering.",
+    "position": 7
+  },
+  {
+    "name": "Aura Travel Mug",
+    "category": "Lifestyle",
+    "price": 990,
+    "oldPrice": null,
+    "stock": 55,
+    "rating": 4.4,
+    "reviews": 38,
+    "badge": "New",
+    "image": "/images/external-8.webp",
+    "images": [
+      "/images/external-8.webp",
+      "/images/external-9.webp"
+    ],
+    "tags": [
+      "COD"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111827"
+      },
+      {
+        "name": "Green",
+        "hex": "#059669"
+      },
+      {
+        "name": "White",
+        "hex": "#F5F5F5"
+      }
+    ],
+    "id": "aura-travel-mug",
+    "description": "Meet the Aura Travel Mug, an everyday essential selected for your space and routine. Ask our team for full specifications and warranty details before ordering.",
+    "position": 8
+  },
+  {
+    "name": "Drift Bluetooth Speaker",
+    "category": "Audio",
+    "price": 2790,
+    "oldPrice": 3490,
+    "stock": 18,
+    "rating": 4.3,
+    "reviews": 74,
+    "badge": "Flash Sale",
+    "image": "/images/external-10.webp",
+    "images": [
+      "/images/external-10.webp",
+      "/images/external-11.webp"
+    ],
+    "tags": [
+      "Free Delivery",
+      "COD"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111827"
+      },
+      {
+        "name": "Blue",
+        "hex": "#2563EB"
+      }
+    ],
+    "id": "drift-bluetooth-speaker",
+    "description": "Meet the Drift Bluetooth Speaker, an everyday essential selected for your space and routine. Ask our team for full specifications and warranty details before ordering.",
+    "position": 9
+  },
+  {
+    "name": "Smell Mini Handheld Fan",
+    "category": "Fan",
+    "price": 400,
+    "oldPrice": 500,
+    "stock": 25,
+    "rating": 4.5,
+    "reviews": 12,
+    "badge": "New",
+    "image": "/images/smell.webp",
+    "images": [
+      "/images/smell.webp",
+      "/images/smell2.webp"
+    ],
+    "tags": [
+      "COD"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#F5F5F5"
+      },
+      {
+        "name": "Pink",
+        "hex": "#F9C9CE"
+      }
+    ],
+    "id": "smell-mini-handheld-fan",
+    "description": "A refreshing addition to your everyday carry. A lightweight handheld fan with a soft palette and a simple, playful silhouette.",
+    "position": 10
+  }
+]
